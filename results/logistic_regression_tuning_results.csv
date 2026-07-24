@@ -1,0 +1,2 @@
+Best Parameters,Best CV Accuracy
+"{'C': 0.1, 'penalty': 'l2', 'solver': 'liblinear'}",0.9736263736263737

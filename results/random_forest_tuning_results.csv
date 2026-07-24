@@ -1,0 +1,2 @@
+Best Parameters,Best CV Accuracy
+"{'max_depth': None, 'min_samples_split': 2, 'n_estimators': 50}",0.9670329670329672
