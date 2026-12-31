@@ -155,3 +155,8 @@ PhD Student in Artificial Intelligence
 
 Research Interest:
 Healthcare Data Science and Medical AI
+
+## Visualizations
+<img src="images/model_accuracy_comparison.png" width="700">
+<img src="images/feature_importance.png" width="700">
+<img src="images/roc_curve_comparison.png" width="700">
