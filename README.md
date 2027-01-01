@@ -85,6 +85,8 @@ Performance:
 
 - Test Accuracy: 97.37%
 - Cross Validation Accuracy: 97.58%
+- Malignant Recall: 0.93 (39/42)
+- Malignant Precision: 1.00
 
 The trained model was saved as:
 
